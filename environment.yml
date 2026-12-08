@@ -1,0 +1,27 @@
+name: charophyte-seq
+channels:
+  - conda-forge
+  - bioconda
+  # No "defaults": mixing it in solved to an R that cannot load its packages.
+dependencies:
+  # R 4.4.3+: conda-forge r-* packages are built for 4.4.3; r-base 4.4.1 fails with "data_table.dylib not found".
+  - r-base>=4.4.3,<4.5
+  - r-data.table
+  - r-r.utils  # needed by fread() to read .gz files (DIAMOND hits)
+  - r-dplyr
+  - r-ggplot2
+  - r-patchwork
+  - r-scales
+  - r-ape
+  - r-jsonlite
+  - minimap2
+  - samtools
+  - bcftools
+  - mafft
+  - blast
+  - flye
+  - medaka
+  - cutadapt
+  - chopper
+  - diamond
+  - nanoplot
